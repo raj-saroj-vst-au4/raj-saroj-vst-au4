@@ -23,23 +23,23 @@ mkdirSync(out, { recursive: true });
 const USER = 'raj-saroj-vst-au4';
 
 const ENTRIES = [
-  { repo: 'finconf', lang: 'PHP', private: true,
+  { repo: 'finconf', private: true,
     text: 'A finance conference: registration, papers, posters.' },
-  { repo: 'PhD-leaves', lang: 'PHP',
+  { repo: 'PhD-leaves',
     text: 'Leave applications, routed from guide to HOD to admin.' },
-  { repo: 'AI-Server-Autopilot', lang: 'TypeScript',
+  { repo: 'AI-Server-Autopilot',
     text: 'One pane to monitor and automate a fleet of Linux servers.' },
-  { repo: 'AI-RTI-Responder', lang: 'PHP',
+  { repo: 'AI-RTI-Responder',
     text: 'Drafts RTI replies from the source files; a person verifies.' },
-  { repo: 'localvidconf', lang: 'TypeScript',
+  { repo: 'localvidconf',
     text: 'Video conferencing that stays on your own network.' },
-  { repo: 'trimmed-koha', lang: 'TypeScript',
+  { repo: 'trimmed-koha',
     text: 'Library desk: catalogue, QR issue and return, fines.' },
-  { repo: 'itventory', lang: 'PHP',
+  { repo: 'itventory',
     text: 'IT asset register: every machine, vendor and repair.' },
-  { repo: 'certvalidator', lang: 'PHP',
+  { repo: 'certvalidator',
     text: 'Issue certificates; anyone can verify one from its QR code.' },
-  { repo: 'ai-formatter', lang: 'PHP',
+  { repo: 'ai-formatter',
     text: 'Thousands of PDFs in, one clean Excel sheet out.' },
 ];
 
@@ -168,7 +168,6 @@ function hero(t) {
     wr(text(F.hand, 'and the servers they run on.', CX, 323, 33, { fill: t.pen }), 1.85, 0.4),
     // the register's column heads
     hline(372, t.ink, { w: 2 }),
-    text(F.print, 'Written in', LX, 399, 19, { anchor: 'end', fill: t.ink }),
     text(F.print, 'Particulars', CX, 399, 19, { fill: t.ink }),
     hline(411, t.ink, { w: 1.2 }),
     hline(415, t.ink, { w: 1.2 }),
@@ -178,7 +177,7 @@ function hero(t) {
 }
 
 const rowAlt = e =>
-  `${e.repo} (${e.lang}${e.private ? ', private repository' : ''}): ${e.text}`;
+  `${e.repo}${e.private ? ' (private repository)' : ''}: ${e.text}`;
 
 function row(e, t) {
   const H = PITCH * 2;
@@ -186,7 +185,6 @@ function row(e, t) {
     marginLine(H, t.margin),
     hline(PITCH - 0.5, t.rule),
     hline(H - 0.5, t.rule),
-    text(F.hand, e.lang, LX, 38, 22, { anchor: 'end', fill: t.pen }),
     text(F.handBold, e.repo, CX, 38, 35, { fill: t.pen }),
     text(F.hand, e.text, CX, 86, 24, { fill: t.ink }),
     e.private ? stamp('PRIVATE', 716, 27, { size: 19, padX: 10, padY: 8, angle: -4, c: t.stamp }) : '',
