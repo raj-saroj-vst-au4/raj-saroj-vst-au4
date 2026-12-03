@@ -9,7 +9,6 @@
 <a href="https://github.com/raj-saroj-vst-au4/itventory"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/itventory-dark.svg"><img src="assets/itventory-light.svg" width="100%" align="top" alt="itventory (PHP): IT asset register: every machine, vendor and repair."></picture></a>
 <a href="https://github.com/raj-saroj-vst-au4/certvalidator"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/certvalidator-dark.svg"><img src="assets/certvalidator-light.svg" width="100%" align="top" alt="certvalidator (PHP): Issue certificates; anyone can verify one from its QR code."></picture></a>
 <a href="https://github.com/raj-saroj-vst-au4/ai-formatter"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ai-formatter-dark.svg"><img src="assets/ai-formatter-light.svg" width="100%" align="top" alt="ai-formatter (PHP): Thousands of PDFs in, one clean Excel sheet out."></picture></a>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/radav-revamp-dark.svg"><img src="assets/radav-revamp-light.svg" width="100%" align="top" alt="radav-revamp (HTML, private repository): A college's WordPress site, rebuilt as plain static files."></picture>
 <a href="https://github.com/raj-saroj-vst-au4?tab=repositories&type=source"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/carried-dark.svg"><img src="assets/carried-light.svg" width="100%" align="top" alt="Carried forward to the Repositories tab."></picture></a>
 </p>
 

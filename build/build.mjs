@@ -41,8 +41,6 @@ const ENTRIES = [
     text: 'Issue certificates; anyone can verify one from its QR code.' },
   { repo: 'ai-formatter', lang: 'PHP',
     text: 'Thousands of PDFs in, one clean Excel sheet out.' },
-  { repo: 'radav-revamp', lang: 'HTML', private: true,
-    text: "A college's WordPress site, rebuilt as plain static files." },
 ];
 
 const THEMES = {
