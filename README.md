@@ -1,5 +1,5 @@
 <p>
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" align="top" alt="Raj Saroj. Station: Mumbai. Nature of work: software a university office runs on, and the servers under it. Stamped: in daily use."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" align="top" alt="Raj Saroj. Station: Mumbai. Nature of work: full-stack web apps and AI tools, and the servers they run on. Stamped: in daily use."></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/finconf-dark.svg"><img src="assets/finconf-light.svg" width="100%" align="top" alt="finconf (PHP, private repository): A finance conference: registration, papers, posters."></picture>
 <a href="https://github.com/raj-saroj-vst-au4/PhD-leaves"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/PhD-leaves-dark.svg"><img src="assets/PhD-leaves-light.svg" width="100%" align="top" alt="PhD-leaves (PHP): Leave applications, routed from guide to HOD to admin."></picture></a>
 <a href="https://github.com/raj-saroj-vst-au4/AI-Server-Autopilot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/AI-Server-Autopilot-dark.svg"><img src="assets/AI-Server-Autopilot-light.svg" width="100%" align="top" alt="AI-Server-Autopilot (TypeScript): One pane to monitor and automate a fleet of Linux servers."></picture></a>
@@ -12,6 +12,6 @@
 <a href="https://github.com/raj-saroj-vst-au4?tab=repositories&type=source"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/carried-dark.svg"><img src="assets/carried-light.svg" width="100%" align="top" alt="Carried forward to the Repositories tab."></picture></a>
 </p>
 
-Most of this was written for the School of Management at IIT Bombay, and it runs on servers I also look after: Linux, mail, GPU machines, and whatever it takes to get them back up.
+Most of these run on servers I also look after: Linux, mail, GPU machines, and whatever it takes to get them back up.
 
-PHP and MySQL where the office already runs them. Next.js, TypeScript and Prisma for the newer apps. Docker and nginx underneath.
+PHP and MySQL for most of it. Next.js, TypeScript and Prisma for the newer apps. Docker and nginx underneath.

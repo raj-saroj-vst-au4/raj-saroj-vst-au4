@@ -139,7 +139,7 @@ function stamp(label, cx, cy, { size, padX, padY, angle, c, cls = '' }) {
 const svg = (h, body, { defs = '', label }) =>
   `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${h}" width="${W}" height="${h}" role="img" aria-label="${label.replace(/"/g, '&quot;')}"><defs>${INK}${defs}</defs>${body}</svg>\n`;
 
-const HERO_ALT = 'Raj Saroj. Station: Mumbai. Nature of work: software a university office runs on, and the servers under it. Stamped: in daily use.';
+const HERO_ALT = 'Raj Saroj. Station: Mumbai. Nature of work: full-stack web apps and AI tools, and the servers they run on. Stamped: in daily use.';
 
 function hero(t) {
   const H = 416;
@@ -163,9 +163,9 @@ function hero(t) {
     wr(text(F.hand, 'Mumbai', CX, 197, 40, { fill: t.pen }), 1.0, 0.3),
     text(F.print, 'Nature of work', LX, 263, 19, { anchor: 'end', fill: t.muted }),
     dots(277),
-    wr(text(F.hand, 'Software a university office runs on,', CX, 265, 33, { fill: t.pen }), 1.3, 0.55),
+    wr(text(F.hand, 'Full-stack web apps and AI tools,', CX, 265, 33, { fill: t.pen }), 1.3, 0.55),
     dots(335),
-    wr(text(F.hand, 'and the servers under it.', CX, 323, 33, { fill: t.pen }), 1.85, 0.4),
+    wr(text(F.hand, 'and the servers they run on.', CX, 323, 33, { fill: t.pen }), 1.85, 0.4),
     // the register's column heads
     hline(372, t.ink, { w: 2 }),
     text(F.print, 'Written in', LX, 399, 19, { anchor: 'end', fill: t.ink }),
@@ -231,9 +231,9 @@ const readme = `<p>
 ${lines.join('\n')}
 </p>
 
-Most of this was written for the School of Management at IIT Bombay, and it runs on servers I also look after: Linux, mail, GPU machines, and whatever it takes to get them back up.
+Most of these run on servers I also look after: Linux, mail, GPU machines, and whatever it takes to get them back up.
 
-PHP and MySQL where the office already runs them. Next.js, TypeScript and Prisma for the newer apps. Docker and nginx underneath.
+PHP and MySQL for most of it. Next.js, TypeScript and Prisma for the newer apps. Docker and nginx underneath.
 `;
 writeFileSync(join(root, 'README.md'), readme);
 console.log(`built ${Object.keys(THEMES).length * (ENTRIES.length + Object.keys(files).length)} images and README.md`);
